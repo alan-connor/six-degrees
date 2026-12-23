@@ -1,7 +1,7 @@
 # Contributing
 
 Thanks for your interest in Six Degrees of Rock. This is primarily a showcase
-and learning project, but issues and pull requests are welcome.
+project, but issues and pull requests are welcome.
 
 ## Reporting a wrong connection
 
