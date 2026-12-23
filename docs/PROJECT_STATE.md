@@ -4,7 +4,7 @@ A living note on where "Six Degrees of Rock" stands, so any tool (or person) can
 
 ## What this is
 
-A learning project that maps rock musicians into a network and finds the "degrees of separation" between any two, through shared bands. It's a full-pipeline exercise: **gather → store → graph → API → UI**. Learner is at a "some coding" level.
+A full-stack project that maps rock musicians into a network and finds the "degrees of separation" between any two, through shared bands. It covers the full pipeline: **gather → store → graph → API → UI**.
 
 ## Architecture (decided)
 
@@ -30,11 +30,11 @@ six-degrees/
 │   ├── crawl.py         # Phase 1 crawler: MusicBrainz -> Postgres (see Phase 1)
 │   ├── api.py           # Phase 4 FastAPI backend (/musicians, /path, /neighbors)
 │   ├── rock_genres.py   # rock-genre allowlist (113 genres) + is_rock() for the crawl boundary
-│   └── setup/           # one-time / learning scripts
+│   └── setup/           # one-time and demo scripts
 │       ├── check_db.py       # connection checkpoint
 │       ├── create_tables.py  # build schema (musicians, bands, memberships)
 │       ├── load_seed.py      # CSV -> Postgres (idempotent)
-│       └── bfs_demo.py       # completed learning exercise: hand-written BFS. NOT a pipeline step.
+│       └── bfs_demo.py       # demo: hand-written BFS. NOT a pipeline step.
 ├── data/
 │   ├── rock_memberships_seed.csv   # original seed: 170 memberships, 103 musicians, 46 bands
 │   ├── extra_seed_bands.txt        # expansion seeds (new wave/80s/90s/metal), one name/line, for --add-seeds
